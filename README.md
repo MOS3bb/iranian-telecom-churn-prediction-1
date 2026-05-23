@@ -144,7 +144,6 @@ jupyter
 - [ ] Add SHAP values for individual prediction explainability
 - [ ] Try gradient boosting models (XGBoost, LightGBM, CatBoost)
 - [ ] Add ROC-AUC curves comparing all 5 models visually
-- [ ] Deploy best model as a Streamlit web app
 - [ ] Apply SMOTE instead of RandomOverSampler and compare results
 
 ---
